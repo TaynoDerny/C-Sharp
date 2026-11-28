@@ -1,0 +1,63 @@
+<Window x:Class="Task3.Server.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Задание 3 — Сервер (чат)"
+        Height="560" Width="760"
+        MinHeight="420" MinWidth="600"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0"
+                   Text="Сервер чата: обмен сообщениями до строки «Пока», после чего соединение закрывается."
+                   TextWrapping="Wrap"
+                   Margin="0,0,0,10" />
+
+        <WrapPanel Grid.Row="1" Margin="0,0,0,10">
+            <TextBlock Text="Порт:" VerticalAlignment="Center" Margin="0,0,6,0" />
+            <TextBox x:Name="PortBox" Width="90" Text="20000"
+                     VerticalContentAlignment="Center" />
+            <Button x:Name="StartButton" Content="Запустить сервер"
+                    Width="150" Margin="12,0,0,0" Click="StartButton_Click" />
+            <Button x:Name="StopButton" Content="Остановить"
+                    Width="110" Margin="8,0,0,0" IsEnabled="False" Click="StopButton_Click" />
+
+            <TextBlock Text="Режим:" VerticalAlignment="Center" Margin="18,0,6,0" />
+            <ComboBox x:Name="ModeBox" Width="130" SelectedIndex="0"
+                      VerticalContentAlignment="Center"
+                      SelectionChanged="ModeBox_SelectionChanged">
+                <ComboBoxItem Content="Человек" />
+                <ComboBoxItem Content="Компьютер" />
+            </ComboBox>
+
+            <TextBlock x:Name="StatusText" Text="Сервер остановлен"
+                       VerticalAlignment="Center" Margin="12,0,0,0" Foreground="Gray" />
+        </WrapPanel>
+
+        <TextBox x:Name="LogBox" Grid.Row="2"
+                 IsReadOnly="True" TextWrapping="Wrap"
+                 VerticalScrollBarVisibility="Auto"
+                 FontFamily="Consolas" FontSize="13" />
+
+        <Grid Grid.Row="3" Margin="0,10,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+
+            <TextBox x:Name="MessageInput" Height="30"
+                     VerticalContentAlignment="Center"
+                     IsEnabled="False"
+                     KeyDown="MessageInput_KeyDown" />
+            <Button x:Name="SendButton" Grid.Column="1" Content="Отправить"
+                    Width="110" Margin="8,0,0,0"
+                    IsEnabled="False" Click="SendButton_Click" />
+        </Grid>
+    </Grid>
+</Window>
