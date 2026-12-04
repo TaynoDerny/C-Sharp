@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Parts.Client/Parts.Client.csproj" />
+  <Project Path="Parts.Common/Parts.Common.csproj" />
+  <Project Path="Parts.Server/Parts.Server.csproj" />
+</Solution>
