@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Z1.Receiver/Z1.Receiver.csproj" />
+  <Project Path="Z1.Sender/Z1.Sender.csproj" />
+  <Project Path="Z2.Client/Z2.Client.csproj" />
+  <Project Path="Z2.Server/Z2.Server.csproj" />
+  <Project Path="Z3.Sender/Z3.Sender.csproj" />
+  <Project Path="Z3.Spy/Z3.Spy.csproj" />
+  <Project Path="Z3.Subscriber/Z3.Subscriber.csproj" />
+</Solution>
