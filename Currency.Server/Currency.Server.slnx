@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Currency.Clients/Currency.Clients.csproj" />
+  <Project Path="Currency.Common/Currency.Common.csproj" />
+  <Project Path="Currency.Server/Currency.Server.csproj" />
+</Solution>
